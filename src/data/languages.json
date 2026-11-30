@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-23",
+  "generatedAt": "2026-11-30",
   "source": "GitHub API, public non-fork repositories owned by Terminalkid09",
-  "files": 2380,
+  "files": 2521,
   "repos": [
     {
       "name": "aegis-ecosystem",
-      "files": 464,
-      "lines": 76264
+      "files": 605,
+      "lines": 104924
     },
     {
       "name": "MyPortfolio-React",
@@ -69,80 +69,80 @@
       "lines": 73
     }
   ],
-  "total": 471758,
+  "total": 500418,
   "languages": [
     {
       "name": "Python",
-      "lines": 357778,
-      "share": 75.8
+      "lines": 368513,
+      "share": 73.6
     },
     {
       "name": "C++ / headers",
       "lines": 46949,
-      "share": 10
+      "share": 9.4
     },
     {
       "name": "TypeScript",
-      "lines": 41550,
-      "share": 8.8
-    },
-    {
-      "name": "Java",
-      "lines": 11097,
-      "share": 2.4
+      "lines": 42260,
+      "share": 8.4
     },
     {
       "name": "Other",
-      "lines": 10366,
-      "share": 2.2
+      "lines": 15914,
+      "share": 3.2
     },
     {
       "name": "Go",
-      "lines": 4018,
-      "share": 0.9
+      "lines": 14965,
+      "share": 3
+    },
+    {
+      "name": "Java",
+      "lines": 11817,
+      "share": 2.4
     }
   ],
   "excludingTests": {
-    "total": 348410,
+    "total": 371157,
     "languages": [
       {
         "name": "Python",
-        "lines": 240279,
-        "share": 69
+        "lines": 248676,
+        "share": 67
       },
       {
         "name": "C++ / headers",
         "lines": 46008,
-        "share": 13.2
+        "share": 12.4
       },
       {
         "name": "TypeScript",
-        "lines": 40101,
-        "share": 11.5
+        "lines": 40660,
+        "share": 11
       },
       {
         "name": "Other",
-        "lines": 10366,
+        "lines": 15732,
+        "share": 4.2
+      },
+      {
+        "name": "Go",
+        "lines": 10971,
         "share": 3
       },
       {
         "name": "Java",
-        "lines": 8627,
+        "lines": 9110,
         "share": 2.5
-      },
-      {
-        "name": "Go",
-        "lines": 3029,
-        "share": 0.9
       }
     ],
     "split": {
-      "Python": 69,
-      "C++ / headers": 13.2,
-      "TypeScript": 11.5,
-      "Other": 3,
-      "Java": 2.5,
-      "Go": 0.9
+      "Python": 67,
+      "C++ / headers": 12.4,
+      "TypeScript": 11,
+      "Other": 4.2,
+      "Go": 3,
+      "Java": 2.5
     }
   }
 }
